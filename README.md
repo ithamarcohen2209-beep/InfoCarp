@@ -60,13 +60,14 @@ Bathymetry uses saved measurements and does not invent depth outside the measure
 
 Catch-photo presence checks can send a reduced image to OpenAI. They are probabilistic, and uncertain/unavailable validation does not guarantee the image is accepted. See the privacy policy for external processing and retention limits.
 
-## Version information reviewed on 10 October 2026
+## Phones, watches and weather
 
-- Web source release: **212**.
-- Android source/build: **1.69.0**, version code **71**.
-- iOS source: **1.61.0**, build **62**.
+Use [InfoCarp](https://infocarp.com) for the current web experience. Check your store and device for installed phone and watch versions. Some features depend on the installed build, permissions and pairing.
 
-These are source/build identifiers, not proof of Google Play or App Store publication. See [CHANGELOG.md](CHANGELOG.md) for public-facing changes and [AUDIT.md](AUDIT.md) for the synchronization boundary.
+- Supported iPhones offer Siri and Shortcuts actions. Apple Watch and Wear OS companions can capture a catch for synchronization with the phone.
+- On Wear OS, start a fishing session on the paired Android phone before refreshing the watch. Dictating bait in the watch form uses speech input.
+- The pressure chart supports multiple units and time selection. Wind maps and recent conditions help interpret forecasts. Treat them as estimates.
+- [Support](support.html) covers sign-in, watch synchronization and timer troubleshooting. See [Privacy](privacy.html) for device data handling.
 
 ## Contributing and security
 

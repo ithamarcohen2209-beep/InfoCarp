@@ -1,5 +1,10 @@
 # Public-facing change notes
 
+## 31 December 2026
+
+Updated guidance for paired watches, offline catches, Siri, rod alerts and weather. Documented device data sharing and lock screen visibility. Removed obsolete build numbers from the overview. Store availability depends on the installed version.
+
+
 ## 10 October 2026 — alignment with current application source
 
 - Documented equipment assignments separately from group shopping, Excel import preview/duplicate handling and automatic basket estimates.
